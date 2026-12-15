@@ -1,18 +1,18 @@
 {
     "osVersionRequirements": [
         {
-            "requiredMinimumOSVersion": "27.2.1",
-            "requiredInstallationDate": "2026-12-17T00:00:00Z",
+            "requiredMinimumOSVersion": "27.3",
+            "requiredInstallationDate": "2026-12-28T00:00:00Z",
             "targetedOSVersionsRule": "27"
         },
         {
-            "requiredMinimumOSVersion": "26.7.3",
-            "requiredInstallationDate": "2026-12-17T00:00:00Z",
+            "requiredMinimumOSVersion": "26.7.4",
+            "requiredInstallationDate": "2026-12-28T00:00:00Z",
             "targetedOSVersionsRule": "26"
         },
         {
-            "requiredMinimumOSVersion": "26.7.3",
-            "requiredInstallationDate": "2026-12-21T00:00:00Z",
+            "requiredMinimumOSVersion": "26.7.4",
+            "requiredInstallationDate": "2026-12-22T00:00:00Z",
             "targetedOSVersionsRule": "default"
         }
     ],
